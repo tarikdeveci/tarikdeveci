@@ -23,9 +23,9 @@ const max = Math.max(1, ...weeks.flatMap((w) => w.contributionDays.map((d) => d.
 const W = 1200, H = 408, X0 = 48, Y0 = 342, TALLEST = 130;
 const week = [19.4, -3.4], day = [10, 6], GAP = 0.84;
 const RAMP = [
-  ["#4257e0", "#2c3fc0", "#2233a3"],
-  ["#7f90ff", "#5165e0", "#3d4fc4"],
-  ["#b9c3ff", "#8593e6", "#6b79cc"],
+  ["#454d73", "#333a5a", "#282e49"],
+  ["#7a82a6", "#5d6485", "#4a506c"],
+  ["#cdd2e4", "#9ca2ba", "#7e849c"],
   ["#dfff4f", "#b3d02f", "#8ea81f"],
 ];
 const n = (v) => +v.toFixed(1);
@@ -39,7 +39,7 @@ function tower(w, d, count) {
   const a = [x, y], b = [x + week[0] * GAP, y + week[1] * GAP];
   const c = [b[0] + day[0] * GAP, b[1] + day[1] * GAP], e = [x + day[0] * GAP, y + day[1] * GAP];
   const up = ([px, py]) => [px, py - h];
-  if (!count) return poly([a, b, c, e], "#1a2350");
+  if (!count) return poly([a, b, c, e], "#151a33");
   const [top, right, left] = RAMP[Math.min(3, Math.floor(scale * 4))];
   return poly([a, e, up(e), up(a)], left) + poly([e, c, up(c), up(e)], right) + poly([a, b, c, e].map(up), top);
 }
@@ -60,7 +60,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" rol
 @keyframes rise{from{opacity:0;transform:translateY(40px)}}
 @keyframes wave{0%,14%,100%{transform:none}7%{transform:translateY(-12px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect width="${W}" height="${H}" rx="24" fill="#0d1230"/>
+<rect width="${W}" height="${H}" rx="24" fill="#090d23"/>
 <text x="64" y="92" font-size="42" font-weight="800" fill="#fff">${label}</text>
 <text x="64" y="128" font-size="24" font-weight="600" fill="#dfff4f">in the last year</text>
 ${groups}

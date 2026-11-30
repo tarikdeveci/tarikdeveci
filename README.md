@@ -1,5 +1,5 @@
 <a href="https://www.tarikdeveci.com/">
-  <img width="100%" src="https://www.tarikdeveci.com/assets/og.png" alt="Tarık Deveci, AI Product Engineer" />
+  <img width="100%" src="./assets/header.svg" alt="Tarık Deveci, AI Product Engineer. I build systems that perceive, decide, and ship." />
 </a>
 
 I'm Tarık, an AI Product Engineer at Propose (UK) and a 2026 Software Engineering graduate. I learn a new domain fast, turn it into a working product, and stay accountable for it after launch.
@@ -52,3 +52,5 @@ Each one was built in a week or less. The READMEs cover the decisions and tradeo
 - **Backend:** Python, FastAPI, Django, Java / Spring Boot, Node.js, PostgreSQL
 - **Web and mobile:** TypeScript, React, Next.js, React Native / Expo, Flutter
 - **Delivery:** Docker, AWS, GitHub Actions, Jenkins, pytest, JUnit
+
+<img width="100%" src="./assets/skyline.svg" alt="Skyline of my GitHub contributions in the last year" />

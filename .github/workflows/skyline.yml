@@ -2,7 +2,7 @@ name: Update contribution skyline
 
 on:
   schedule:
-    - cron: "17 3 * * *" # Daily, 03:17 UTC
+    - cron: "17 * * * *" # Hourly, at minute 17
   workflow_dispatch:
 
 permissions:
